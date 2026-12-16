@@ -1,0 +1,39 @@
+# ============================================================
+# AI Codebase Assistant — Python Dependencies
+# ============================================================
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# LLM — Groq (free tier: llama-3.3-70b-versatile)
+groq
+
+# Embeddings — local sentence-transformers (completely free, no API key)
+sentence-transformers
+
+# Vector store
+faiss-cpu
+
+# Code parsing (Tree-sitter)
+tree-sitter>=0.25,<0.26
+tree-sitter-language-pack==1.29.0
+
+# Chunking / tokenisation
+tiktoken
+
+# Git operations
+gitpython
+
+# Environment management
+python-dotenv
+
+# Data validation
+pydantic
+pydantic-settings
+
+# Numpy (required by FAISS + sentence-transformers)
+numpy
+
+# HTTP utilities
+httpx

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAtlas — Intelligent Codebase Assistant</title>
+  <meta name="description" content="AI-powered codebase assistant using RAG. Ask questions about any GitHub repository and get precise answers with file and line references." />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts: Inter + JetBrains Mono -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Highlight.js for code syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+
+  <!-- Marked.js for markdown rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js" defer></script>
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+
+  <!-- App shell — filled by JavaScript SPA -->
+  <div id="app">
+    <!-- Loading splash shown before JS initialises -->
+    <div id="initial-loader" class="initial-loader">
+      <div class="loader-orb"></div>
+      <span class="loader-text">CodeAtlas</span>
+    </div>
+  </div>
+
+  <script src="/static/demo.js" defer></script>
+
+  <!-- Component scripts (load order matters) -->
+  <script src="/static/components/landing.js" defer></script>
+  <script src="/static/components/sidebar.js" defer></script>
+  <script src="/static/components/chat.js" defer></script>
+  <script src="/static/components/references.js" defer></script>
+  <script src="/static/components/summaries.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
