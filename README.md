@@ -1,4 +1,4 @@
-# 🔭 CodeLens AI — Intelligent Codebase Assistant
+# 🔭 CodeAtlas — Intelligent Codebase Assistant
 
 > A **production-grade RAG system** for understanding any GitHub repository through natural language Q&A. Powered by **Tree-sitter**, **FAISS**, **OpenAI GPT-4o-mini**, and **LangChain**.
 

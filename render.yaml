@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: codelens-ai
+    name: codeatlas
     env: python
     plan: free
     buildCommand: "pip install -r requirements.txt && python build_model.py"
@@ -11,6 +11,6 @@ services:
       - key: GROQ_API_KEY
         sync: false  # Render will prompt the user for this key during setup
       - key: CHAT_MODEL
-        value: "llama-3.3-70b-versatile"
+        value: "openai/gpt-oss-120b"
       - key: EMBEDDING_MODEL
         value: "all-MiniLM-L6-v2"
